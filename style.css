@@ -1,0 +1,57 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    height: 100vh;
+    background-image: linear-gradient(to left bottom, lightgreen, lightblue);
+}
+
+.container {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 20px;
+}
+
+.header {
+    font-size: 30px;
+}
+
+body {
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    height: 30px;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background: rgba(255, 255, 255, .4);
+    border-color: rgba(255, 255, 255, .5);
+}
+
+section {
+    text-align: left;
+}
+
+h4 {
+    text-align: left;
+}
+
+.answer {
+    margin-top: 20px;
+}
+
+.calculateBtn {
+    background-color: lightgreen;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 10px;
+    font-size: 20px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, .3);
+    cursor: pointer;
+    width: 95%;
+}
